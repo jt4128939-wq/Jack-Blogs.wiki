@@ -3,6 +3,7 @@
 <p><strong><strong>About the Company</strong></strong></p>
 <p>The organization is one of India&rsquo;s largest digital healthcare platforms, connecting users with doctors, hospitals, pharmacies and diagnostic centers.</p>
 <p>Its nearly 1,800 employees work across customer success, service, and operations teams to support an extensive telehealth and health-tech network. With employees performing diverse roles, the company needed a digital platform that could make recognition and engagement accessible, visible, and meaningful across the organization.</p>
+<p><img src="https://cdn-images-1.medium.com/max/1200/1*stDsLOoagxc2okZXPZ3ntA.jpeg" alt="" /></p>
 <p><strong><strong>Building a Digital Culture of Recognition with HiFives</strong></strong></p>
 <p>The company uses the <a href="https://hifives.in/"><strong><u><strong>HiFives employee rewards and recognition platform</strong></u></strong></a>&nbsp;to manage a wide range of formal and informal recognition initiatives.</p>
 <p>HiFives operates alongside ZingHR, the company&rsquo;s HRMS platform, and supports secure single sign-on using employees&rsquo; Google Workspace credentials. This gives employees convenient access to recognition and engagement activities without requiring separate login credentials.</p>
@@ -41,7 +42,6 @@
 <li><strong><strong>Social interaction:</strong></strong>Likes and comments encouraged employees to engage with colleagues&rsquo; posts.</li>
 <li><strong><strong>Visible recognition:</strong></strong>The most popular contributions received rewards and organization-wide visibility.</li>
 </ol>
-<p>&nbsp;</p>
 <p><strong><strong>A Transparent and Data-Driven Recognition Process</strong></strong></p>
 <p>The winners were determined using an objective, easy-to-understand criterion: the number of likes each post received.</p>
 <p>HiFives provided company administrators with dashboards and reports to monitor:</p>
@@ -55,7 +55,6 @@
 </ul>
 <p>The three employees whose posts received the most likes were rewarded with points on the HiFives platform. Their names were also announced on the digital recognition wall, allowing colleagues across the organization to celebrate their achievement.</p>
 <p>The winners could redeem their reward points for e-gift cards from the available rewards catalog.</p>
-<p>&nbsp;</p>
 <p><strong><strong>The Impact</strong></strong></p>
 <p>The World Photography Day campaign demonstrated how an employee recognition platform can support far more than formal awards.</p>
 <ol>
@@ -82,7 +81,6 @@
 <p>The initiative succeeded because it was simple, social, and rewarding.</p>
 <p>Employees did not need to use a separate contest Website, email photographs to HR, or complete lengthy participation forms. They could access HiFives using their existing Google Workspace identities, post photographs, interact with colleagues, and view the winners within a familiar digital environment.</p>
 <p>The campaign also provided a healthy balance between intrinsic and extrinsic motivation. Employees received social appreciation through likes and comments, while the winners earned formal recognition and redeemable reward points.</p>
-<p>&nbsp;</p>
 <p><strong><strong>Key Takeaways </strong></strong></p>
 <p>By using HiFives, the digital healthcare company transformed World Photography Day into a lively, employee-led celebration of creativity and workplace culture.</p>
 <p>Nearly 500 photographs were shared in one week, employees connected through likes and comments, and the most popular contributors received reward points and organization-wide recognition.</p>
